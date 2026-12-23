@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー — 家事と献立</title>
+<meta name="description" content="家事・買い物・献立の管理アプリ「家事と献立」が取り扱うデータと、その利用目的について。">
+<style>
+  :root{
+    --ink:#1f2933;
+    --muted:#5f6f68;
+    --paper:#ffffff;
+    --tint:#edf1ee;
+    --rule:#cfd9d3;
+    --accent:#3d6b5a;
+    --sans:"Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",system-ui,sans-serif;
+    --serif:"Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--tint);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:17px;
+    line-height:1.9;
+    font-feature-settings:"palt" 1;
+  }
+  .sheet{
+    max-width:38rem;
+    margin:0 auto;
+    background:var(--paper);
+    padding:4rem 1.75rem 3rem;
+    min-height:100vh;
+  }
+  .masthead{
+    border-bottom:1px solid var(--rule);
+    padding-bottom:2rem;
+    margin-bottom:2rem;
+  }
+  .back{
+    display:inline-block;
+    margin-bottom:1.75rem;
+    font-size:.85rem;
+    color:var(--muted);
+  }
+  h1{
+    font-family:var(--serif);
+    font-size:1.9rem;
+    font-weight:600;
+    letter-spacing:.05em;
+    line-height:1.5;
+    margin:0 0 .75rem;
+  }
+  .updated{margin:0;color:var(--muted);font-size:.85rem}
+  h2{
+    font-family:var(--serif);
+    font-size:1.15rem;
+    font-weight:600;
+    letter-spacing:.04em;
+    margin:2.75rem 0 .9rem;
+    padding-left:.7rem;
+    border-left:3px solid var(--accent);
+  }
+  p{margin:0 0 1.1rem;max-width:34em}
+  ul{margin:0 0 1.1rem;padding-left:1.2em;max-width:34em}
+  li{margin-bottom:.5rem}
+  dl{margin:0 0 1.1rem;max-width:34em}
+  dt{font-weight:600;margin-top:1.2rem}
+  dd{margin:.15rem 0 0;color:var(--muted)}
+  a{color:var(--accent)}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .callout{
+    margin:1.5rem 0;
+    padding:1.1rem 1.25rem;
+    background:var(--tint);
+    border-left:3px solid var(--accent);
+    max-width:34em;
+  }
+  .callout p{margin:0;font-size:.95rem}
+  footer{
+    margin-top:3.5rem;
+    padding-top:1.5rem;
+    border-top:1px solid var(--rule);
+    color:var(--muted);
+    font-size:.85rem;
+  }
+  @media (max-width:480px){
+    .sheet{padding:2.5rem 1.25rem 2.5rem}
+    h1{font-size:1.5rem}
+  }
+</style>
+</head>
+<body>
+<main class="sheet">
+
+  <a class="back" href="index.html">← 家事と献立</a>
+
+  <header class="masthead">
+    <h1>プライバシーポリシー</h1>
+    <!-- ▼ 公開した日付に変更してください -->
+    <p class="updated">最終更新：2026年12月23日</p>
+  </header>
+
+  <p>「家事と献立」（以下、本アプリ）は、作者が自身の家庭で使うために開発した個人用のウェブアプリです。本ポリシーでは、本アプリが取り扱うデータとその目的を説明します。</p>
+
+  <h2>利用者の範囲</h2>
+  <p>本アプリは一般公開されておらず、利用するのは作者および同居する家族のみです。アカウント登録の受け付けや、第三者への提供は行っていません。</p>
+
+  <h2>本アプリが扱うデータ</h2>
+  <dl>
+    <dt>家事・買い物・献立の記録</dt>
+    <dd>家事の名称と締切、買い物リストの品目、献立の予定、レシピの材料と手順など、利用者が本アプリに入力した内容。</dd>
+
+    <dt>家族の名前と年齢</dt>
+    <dd>買い物アイテムの分類や献立の提案を家庭の状況に合わせるために利用します。</dd>
+
+    <dt>レシピの画像</dt>
+    <dd>利用者がアップロードした写真と、本アプリが生成したサムネイル画像。</dd>
+  </dl>
+  <p>これらはすべて、作者の Google アカウント内にある本アプリ専用の Google スプレッドシートと、作者が管理する Google Cloud Storage に保存されます。</p>
+
+  <h2>Google のユーザーデータの取り扱い</h2>
+  <p>本アプリが Google アカウントに対して行うのは、次の2点だけです。</p>
+  <ul>
+    <li>本アプリ専用の Google スプレッドシートの読み書き</li>
+    <li>作者が所有する Google Cloud Storage への画像の保存</li>
+  </ul>
+  <p>Gmail、連絡先、カレンダー、および上記以外の Google ドライブ内のファイルには一切アクセスしません。取得したデータを販売・譲渡することはなく、広告目的にも利用しません。</p>
+
+  <div class="callout">
+    <p>本アプリによる Google API から取得した情報の利用および他アプリへの移転は、<a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API サービスのユーザーデータに関するポリシー</a>（限定的使用の要件を含む）に準拠します。</p>
+  </div>
+
+  <h2>外部サービスへの送信</h2>
+  <p>本アプリは、次の機能のために入力内容の一部を外部の API に送信します。</p>
+  <dl>
+    <dt>OpenAI API</dt>
+    <dd>買い物アイテムの名称を送信し、どの業態の店で購入できそうかを推定します。推定の精度を上げるため、家族構成（名前と年齢）を併せて送信します。</dd>
+
+    <dt>Google Gemini API</dt>
+    <dd>レシピの URL または画像を送信し、材料・手順・分量を読み取ります。あわせて栄養の目安の算出、タグの付与、サムネイル画像の生成に利用します。</dd>
+
+    <dt>LINE Messaging API</dt>
+    <dd>締切が近い家事の名称と期日を、あらかじめ登録した LINE の宛先に通知します。</dd>
+  </dl>
+  <p>送信するのは、その機能の実行に必要な範囲に限られます。Google アカウントの認証情報を外部サービスへ送信することはありません。</p>
+
+  <h2>データの保存期間と削除</h2>
+  <p>データは、利用者が本アプリ上で削除するまで保存されます。削除操作を行うと、対象のデータはスプレッドシートから取り除かれます。すべてのデータを消去したい場合は、下記の連絡先までご連絡ください。</p>
+
+  <h2>アクセス権の取り消し</h2>
+  <p>本アプリに付与した Google アカウントへのアクセス権は、<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google アカウントの「サードパーティ製のアプリとサービス」</a>からいつでも取り消せます。</p>
+
+  <h2>セキュリティ</h2>
+  <p>データは作者の Google アカウント内に保存され、アクセスできるのは作者および本アプリの利用を許可された家族に限られます。</p>
+
+  <h2>本ポリシーの変更</h2>
+  <p>内容を変更した場合は、このページを更新し、冒頭の最終更新日を書き換えます。</p>
+
+  <h2>お問い合わせ</h2>
+  <!-- ▼ ここを自分のメールアドレスに置き換えてください -->
+  <p>本ポリシーまたは本アプリについてのご質問は <a href="mailto:shinoharashop@gmail.com">shinoharashop@gmail.com</a> までお願いします。</p>
+
+  <footer>
+    <p>家事と献立 — 個人利用のためのアプリです</p>
+  </footer>
+
+</main>
+</body>
+</html>

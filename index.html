@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ▼ アプリ名を変える場合はこの <title> と本文中の見出しを合わせて変更してください -->
+<title>家事と献立 — 家庭内の家事・買い物・献立を管理するアプリ</title>
+<meta name="description" content="家庭内の家事、買い物リスト、献立をまとめて管理する個人向けのウェブアプリです。">
+<style>
+  :root{
+    --ink:#1f2933;
+    --muted:#5f6f68;
+    --paper:#ffffff;
+    --tint:#edf1ee;
+    --rule:#cfd9d3;
+    --accent:#3d6b5a;
+    --sans:"Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",system-ui,sans-serif;
+    --serif:"Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--tint);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:17px;
+    line-height:1.9;
+    font-feature-settings:"palt" 1;
+  }
+  .sheet{
+    max-width:38rem;
+    margin:0 auto;
+    background:var(--paper);
+    padding:4rem 1.75rem 3rem;
+    min-height:100vh;
+  }
+  .masthead{
+    border-bottom:1px solid var(--rule);
+    padding-bottom:2.5rem;
+    margin-bottom:2.5rem;
+  }
+  .domains{
+    font-family:var(--serif);
+    font-size:2.4rem;
+    line-height:1.45;
+    letter-spacing:.06em;
+    margin:0 0 1.25rem;
+    font-weight:600;
+  }
+  .domains span{display:block}
+  .domains span + span{color:var(--accent)}
+  .domains span + span + span{color:var(--ink)}
+  .standfirst{
+    margin:0;
+    color:var(--muted);
+    font-size:.95rem;
+  }
+  h2{
+    font-family:var(--serif);
+    font-size:1.2rem;
+    font-weight:600;
+    letter-spacing:.04em;
+    margin:2.75rem 0 .9rem;
+    padding-left:.7rem;
+    border-left:3px solid var(--accent);
+  }
+  p{margin:0 0 1.1rem;max-width:34em}
+  ul{margin:0 0 1.1rem;padding-left:1.2em;max-width:34em}
+  li{margin-bottom:.45rem}
+  dl{margin:0 0 1.1rem;max-width:34em}
+  dt{font-weight:600;margin-top:1.1rem}
+  dd{margin:.15rem 0 0;color:var(--muted)}
+  a{color:var(--accent)}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .policy-link{
+    display:block;
+    margin:2.5rem 0 0;
+    padding:1.1rem 1.25rem;
+    background:var(--tint);
+    border-left:3px solid var(--accent);
+    text-decoration:none;
+    color:var(--ink);
+  }
+  .policy-link b{display:block;font-weight:600}
+  .policy-link small{color:var(--muted);font-size:.85rem}
+  footer{
+    margin-top:3.5rem;
+    padding-top:1.5rem;
+    border-top:1px solid var(--rule);
+    color:var(--muted);
+    font-size:.85rem;
+  }
+  @media (max-width:480px){
+    .sheet{padding:2.5rem 1.25rem 2.5rem}
+    .domains{font-size:1.9rem}
+  }
+</style>
+</head>
+<body>
+<main class="sheet">
+
+  <header class="masthead">
+    <h1 class="domains"><span>家事</span><span>買い物</span><span>献立</span></h1>
+    <p class="standfirst">家庭内のこの3つをまとめて管理する、個人用のウェブアプリです。</p>
+  </header>
+
+  <h2>このアプリについて</h2>
+  <p>作者が自分の家庭で使うために開発した、家事・買い物・献立の管理アプリです。一般公開や商用提供はしておらず、利用するのは作者と同居する家族のみです。</p>
+  <p>Google スプレッドシートをデータの保存先として、Google Apps Script 上で動いています。</p>
+
+  <h2>できること</h2>
+  <dl>
+    <dt>家事の管理</dt>
+    <dd>締切のある単発の家事と、「2週間ごと」のように繰り返す家事を登録できます。完了すると次回の予定が自動で計算されます。</dd>
+
+    <dt>買い物リスト</dt>
+    <dd>買うものを登録すると、スーパー・ドラッグストア・ホームセンターなど、どの店で買えそうかを推定して並べ替えます。</dd>
+
+    <dt>献立づくり</dt>
+    <dd>一週間分の献立をカレンダーに置いていけます。レシピは URL や写真からでも登録でき、材料と手順を読み取って保存します。献立に足りない食材は買い物リストに追加されます。</dd>
+
+    <dt>LINE へのお知らせ</dt>
+    <dd>締切が近い家事を LINE に通知します。通知から直接「完了」にすることもできます。</dd>
+  </dl>
+
+  <h2>使っている外部サービス</h2>
+  <p>レシピの読み取りや買い物アイテムの分類に OpenAI と Google Gemini の API を、通知に LINE Messaging API を利用しています。詳しくはプライバシーポリシーに記載しています。</p>
+
+  <a class="policy-link" href="privacy.html">
+    <b>プライバシーポリシー</b>
+    <small>取り扱うデータと、その利用目的について</small>
+  </a>
+
+  <footer>
+    <!-- ▼ ここを自分のメールアドレスに置き換えてください -->
+    <p>お問い合わせ： <a href="mailto:shinoharashop@gmail.com">shinoharashop@gmail.com</a></p>
+  </footer>
+
+</main>
+</body>
+</html>
